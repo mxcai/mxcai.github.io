@@ -37,6 +37,8 @@ nav_order: 1
 	- Scientific Reports
 
 ## Talks
+- Cross-Modal Denoising and Integration of Spatial Multi-Omics Data with CANDIES. 20th International Joint Conference CFE-CMStatistics, Berlin. December 14, 2026.
+- traceCB: Trans-ancestry cell-type-specific eQTLs mapping by integrating scRNA-seq and bulk data.  Workshop on Biostatistics and AI at Shenzhen University, Shenzhen. November 7, 2026.
 - Trans-ancestry cell-type-specific eQTLs mapping by integrating scRNA-seq and bulk data. The 12th International Statistical Genetics and Genomics Conference at Tianjin Medical University, Tianjin. July 16, 2026.
 - Leveraging Trans-Ancestry Gene Co-Regulation for Transcriptome-Wide Association Studies. Young Scholars Workshop of the 2nd Joint Conference on Statistics and Data Science in China at Guizhou, July 9, 2026
 - Trans-ancestry cell-type-specific eQTLs mapping by integrating scRNA-seq and bulk data. Workshop on Biostatistics and AI at CUHK-SZ, Shenzhen. July 1, 2026.
